@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login | Portal</title>
+<style>
+  /* ✨ Reset and body styling */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  /* ✨ Glassmorphism Login Box */
+  .login-container {
+    width: 350px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 40px 35px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    animation: fadeIn 1.5s ease;
+  }
+
+  /* ✨ Heading style */
+  .login-container h1 {
+    color: #fff;
+    font-size: 28px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+  }
+
+  /* ✨ Input field styling */
+  .login-container input[type="text"],
+  .login-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+
+  .login-container input[type="text"]:focus,
+  .login-container input[type="password"]:focus {
+    background: rgba(255, 255, 255, 0.3);
+    box-shadow: 0 0 10px #00ffe0;
+  }
+
+  /* ✨ Button styling */
+  .login-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.4s;
+  }
+
+  .login-container input[type="submit"]:hover {
+    background: linear-gradient(135deg, #6dd5ed, #2193b0);
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.7);
+  }
+
+  /* ✨ Placeholder and subtle text */
+  ::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+  }
+
+  .login-container p {
+    color: #eee;
+    font-size: 14px;
+    margin-top: 20px;
+  }
+
+  .login-container a {
+    color: #00ffe0;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .login-container a:hover {
+    text-decoration: underline;
+  }
+
+  /* ✨ Floating glowing circles background */
+  .circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(70px);
+    opacity: 0.6;
+    animation: float 12s ease-in-out infinite;
+  }
+  .circle.one { width: 200px; height: 200px; background: #00ffe0; top: 10%; left: 20%; animation-delay: 0s; }
+  .circle.two { width: 250px; height: 250px; background: #ff9ff3; bottom: 15%; right: 15%; animation-delay: 3s; }
+  .circle.three { width: 150px; height: 150px; background: #48dbfb; bottom: 30%; left: 10%; animation-delay: 6s; }
+
+  /* ✨ Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-40px); }
+  }
+</style>
+</head>
+<body>
+  <!-- Glowing background circles -->
+  <div class="circle one"></div>
+  <div class="circle two"></div>
+  <div class="circle three"></div>
+
+  <!-- Login Container -->
+  <div class="login-container">
+    <h1>Welcome Back 👋</h1>
+    <form action="login" method="post">
+      <input type="text" name="uname" placeholder="Enter Username" required><br>
+      <input type="password" name="upass" placeholder="Enter Password" required><br>
+      <input type="submit" value="Login">
+    </form>
+    <p>New here? <a href="Register.html">Create an account</a></p>
+  </div>
+</body>
+</html>
