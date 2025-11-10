@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Train Booking | Register</title>
+<style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(120deg, #3a7bd5, #00d2ff);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    .container {
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        width: 400px;
+        padding: 30px;
+        text-align: center;
+    }
+    h2 {
+        margin-bottom: 20px;
+        color: #0072ff;
+        letter-spacing: 1px;
+    }
+    input[type="text"],
+    input[type="password"],
+    input[type="tel"],
+    input[type="email"] {
+        width: 90%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 2px solid #0072ff;
+        border-radius: 10px;
+        font-size: 16px;
+    }
+    input[type="submit"] {
+        background-color: #0072ff;
+        color: white;
+        border: none;
+        padding: 12px 30px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+    input[type="submit"]:hover {
+        background-color: #005fd1;
+    }
+    a {
+        display: block;
+        margin-top: 15px;
+        color: #0072ff;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+</style>
+</head>
+<body>
+    <div class="container">
+        <h2>Create Your Account</h2>
+        <form action="register" method="post">
+            <input type="text" name="uname" placeholder="Enter Username" required><br>
+            <input type="password" name="upass" placeholder="Enter Password" required><br>
+            <input type="email" name="uemail" placeholder="Enter Email" required><br>
+            <input type="tel" name="uphone" placeholder="Enter Mobile Number" pattern="[0-9]{10}" required><br>
+            <input type="submit" value="Register">
+        </form>
+        <a href="Login.html">Already have an account? Login here</a>
+    </div>
+</body>
+</html>
